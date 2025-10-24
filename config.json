@@ -1,0 +1,41 @@
+{
+  "api": "live",
+  "tradeSymbol": "SOXL",
+  "tradeShares": 2000.0,
+  "period": "1",
+  "profitTarget": 1000.0,
+  "backtestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "dayStartTime": "09:35:00",
+  "replayDate": "2025-10-23",
+  "replayClientID": 2025,
+  "replayEnabled": false,
+  "replayAccelerated": false,
+  "replayDebug": false,
+  "replaySpeedFactor": 1000,
+  "replayYear": 2024,
+  "paper": {
+    "enabled": true,
+    "startingCash": 35000.0,
+    "commissionPerShare": 0.005,
+    "slippageBps": 2
+  },
+  "safety": {
+    "enabled": false,
+    "lossLimit": -250.0,
+    "trailingStopPct": 0.5,
+    "riskPerTrade": 250.0,
+    "enableAtrStop": true,
+    "enableTrail": true,
+    "enableEquityTrail": false,
+    "enableDailyLoss": false,
+    "atrStopMult": 3.2,
+    "stopCloseOnly": true,
+    "reentryCooldownBars": 2,
+    "trailStartR": 1.8,
+    "trailGivebackR": 0.75,
+    "scaleOutAtAdverseR": 1.0,
+    "maxDailyLoss": -250.0,
+    "equityTrail": 400.0,
+    "consecutiveStopCloses": 2
+  }
+}
